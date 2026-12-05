@@ -11,3 +11,5 @@
 **Hallazgo principal:** En jóvenes de 10 a 18 años, el uso y rendimiento en videojuegos varían según la plataforma, el título y el día de la semana, mostrando que el puntaje depende más del juego y género que solo de los minutos jugados.
 
 **Historia en Tableau:** [Ver historia](https://public.tableau.com/views/Proyecto_Videojuegos_05/Historia1?:language=es-ES&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+**Dashboard con IA:** (https://ivan-parrales.github.io/historia-equipo05-tema/)
